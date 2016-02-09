@@ -31,7 +31,9 @@ std::cout << nth<int>(v, 1) << std::endl;
 By using the **get** function elements can be looked up in containers by key. Note again that this type of access is linear in time, for any container type except maps and sets.
 
 ```c++
-auto v = imu::vector(std::make_tuple(1, 0), std::make_tuple(3, 1), std::make_tuple(5, 2));
+auto v = imu::vector(std::make_tuple(1, 0), 
+                     std::make_tuple(3, 1), 
+                     std::make_tuple(5, 2));
 std::cout << imu::get<int>(v, 3) << std::endl;
 ```
 
