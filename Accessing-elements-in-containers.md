@@ -39,4 +39,4 @@ std::cout << imu::get<int>(v, 3) << std::endl;
 
     1
 
-Additionally a default value can be supplied when looking up keys, which gets returned, if key lookup fails.
+Additionally a default value can be supplied when looking up keys, which gets returned, if the key lookup fails.
